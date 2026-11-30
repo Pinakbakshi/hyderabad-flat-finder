@@ -74,3 +74,7 @@ HTML, CSS, vanilla JavaScript, Leaflet 1.9.4, OpenStreetMap/CARTO tiles, GitHub 
 ## License
 
 MIT. See LICENSE.
+
+## Portfolio context
+
+This is a static-first product prototype. The data-quality warning above is essential: bundled records are illustrative and must not be represented as verified property inventory or current market availability.
